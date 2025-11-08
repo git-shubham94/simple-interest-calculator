@@ -24,3 +24,5 @@ This project is licensed under the Apache 2.0 License.
 
 ## 👩‍💻 Author
 Developed as part of the GitHub Coursera project.
+### Demo update for Coursera project simulation
+
